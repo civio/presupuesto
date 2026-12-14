@@ -2,6 +2,8 @@
 All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
+
+## [5.6] - 2026-12-14
 ### Fixed
 - The summary bar above the treemap uses the execution figures when the year is over, like the treemap below it, instead of always the budget. civio/presupuesto-management#244
 - The data tables fit on phone screens: they no longer push the page sideways and cut off the execution column. civio/presupuesto-management#1374
@@ -461,7 +463,8 @@ All notable changes to this project will be documented in this file.
 ### Forked from [aragonopendata/presupuesto](https://github.com/aragonopendata/presupuesto) - 2016-01-28
 
 
-[Unreleased]: https://github.com/civio/presupuesto/compare/v5.5...HEAD
+[Unreleased]: https://github.com/civio/presupuesto/compare/v5.6...HEAD
+[5.6]: https://github.com/civio/presupuesto/compare/v5.5...v5.6
 [5.5]: https://github.com/civio/presupuesto/compare/v5.4...v5.5
 [5.4]: https://github.com/civio/presupuesto/compare/v5.3...v5.4
 [5.3]: https://github.com/civio/presupuesto/compare/v5.2...v5.3
