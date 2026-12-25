@@ -112,7 +112,7 @@
       {% endif %}
 
 
-      {% if income_articles_id or headings_per_income_article or expense_articles_ids or headings_per_expense_article %}
+      {% if income_articles_ids or headings_per_income_article or expense_articles_ids or headings_per_expense_article %}
       <div class="results-policies panel">
         <div class="panel-heading">
           <h3>{{ _('Artículos y conceptos') }}</h3>
@@ -126,8 +126,8 @@
               </tr>
             </thead>
             <tbody>
-              {{ render_articles(income_articles_id, 'income', descriptions) }}
-              {{ render_articles(expense_articles_id, 'expense', descriptions) }}
+              {{ render_articles(income_articles_ids, 'income', descriptions) }}
+              {{ render_articles(expense_articles_ids, 'expense', descriptions) }}
 
               {{ render_headings(headings_per_income_article, 'income', descriptions) }}
               {{ render_headings(headings_per_expense_article, 'expense', descriptions) }}
